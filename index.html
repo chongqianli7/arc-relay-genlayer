@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Arc Relay</title>
+  <script type="module" crossorigin src="./assets/index-LOnDYeot.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Rwx4vcnT.css">
+
+  <body>
+    <header>
+      <strong>◈ ARC RELAY</strong><button id="connect">Connect Wallet</button>
+    </header>
+    <main>
+      <div id="identity">Read-only visitor</div>
+      <div id="notice" role="status"></div>
+      <section class="arena">
+        <div>
+          <small>ELEMENTAL PUZZLE / 61999</small>
+          <h1>Break both<br />gates.</h1>
+          <p>
+            One element. Two double hits. The first player to clear both gates
+            wins.
+          </p>
+        </div>
+        <div id="gates"></div>
+      </section>
+      <nav>
+        <div id="history"></div>
+        <form id="lookup">
+          <input
+            id="number"
+            type="number"
+            min="1"
+            required
+            aria-label="Record number"
+          /><button>Open</button>
+        </form>
+      </nav>
+      <div id="record"></div>
+      <div id="proof"></div>
+      <details>
+        <summary>Host a new round</summary>
+        <form id="start">
+          <label>Left gate<select id="left"></select></label
+          ><label>Right gate<select id="right"></select></label
+          ><button class="primary">Open round</button>
+        </form>
+      </details>
+    </main>
+    <footer>
+      Arc Relay
+      <a href="https://github.com/chongqianli7/arc-relay-genlayer"
+        >Source & evidence ↗</a
+      >
+    </footer>
+    <dialog id="wallet">
+      <form method="dialog" class="dialog-head">
+        <h3>Signing identity</h3>
+        <button>Close</button>
+      </form>
+      <div id="providers"></div>
+      <div id="wallet-actions"></div>
+    </dialog>
+    <dialog id="confirm">
+      <form method="dialog">
+        <h3>Confirm action</h3>
+        <p id="intent"></p>
+        <button value="cancel">Cancel</button>
+        <button class="primary" value="sign">Sign and send</button>
+      </form>
+    </dialog>
+  </body>
+</html>
