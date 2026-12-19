@@ -1,0 +1,45 @@
+{
+  "address": "0x940B6749866d511e77a346A40D8481c1225FBF24",
+  "signing": "Browser Demo accounts",
+  "viewports": [],
+  "transactions": {
+    "create": {
+      "hash": "0x80b9c48a223d67c228d4e75479af2de2f22e5643f3c3c445ed7a159af4bf3a6a",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "consensus": "MAJORITY_AGREE",
+      "reason": null
+    },
+    "resolve": {
+      "hash": "0xc2f048b3dbe55c708b8e3754033cace55b1d822f05cfb2b3fbdb2977dda2808c",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "consensus": "MAJORITY_AGREE",
+      "reason": null
+    }
+  },
+  "state": {
+    "3": {
+      "host": "0xf5fc990fe509c1e1f17c6b86f370c2e8701148f5",
+      "targets": [
+        "grass",
+        "ice"
+      ],
+      "status": "SOLVED",
+      "plays": [
+        {
+          "player": "0x42eff25fa669a6bf46972f77bfd9a0dc875ccdf8",
+          "attack": "fire",
+          "half_units": [
+            4,
+            4
+          ]
+        }
+      ],
+      "winner": "0x42eff25fa669a6bf46972f77bfd9a0dc875ccdf8"
+    }
+  },
+  "owner": "0xf5fc990fe509c1e1f17c6b86f370c2e8701148f5",
+  "reviewer": "0x42eff25fa669a6bf46972f77bfd9a0dc875ccdf8",
+  "demoUrl": "http://127.0.0.1:4510/"
+}
